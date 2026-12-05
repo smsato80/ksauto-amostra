@@ -1651,5 +1651,94 @@ try{
 }catch(e){}
 })();
 </script>
+<style>
+
+/* ===== ULTRA 3 KS AUTO: redesign cinematográfico.
+   Só apresentação: nenhum texto, foto ou número muda.
+   Nada nasce escondido aqui; os reveals seguem os da camada U2. ===== */
+
+/* ---------- HERO CINEMATOGRÁFICO (foto cheia, tela inteira) ---------- */
+.hero{position:relative;width:100vw;margin-left:calc(50% - 50vw);padding:0;overflow:hidden;background:#071f19;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;height:auto;z-index:1;background:linear-gradient(97deg,rgba(4,24,19,.97) 0%,rgba(4,24,19,.92) 42%,rgba(4,24,19,.58) 68%,rgba(4,24,19,.38) 100%),linear-gradient(to top,rgba(4,24,19,.72),rgba(4,24,19,0) 42%);pointer-events:none}
+.hero-img{position:absolute;inset:0;z-index:0;border-radius:0}
+.hero-img::before{display:none}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:64% 34%;border-radius:0}
+.hero-grid{display:block;position:static;max-width:1160px;margin:0 auto;padding:104px 22px 12px}
+.hero-grid>div:first-child{max-width:640px;position:relative;z-index:2}
+.hero .kicker{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.38);color:#bfe6d2;backdrop-filter:blur(8px)}
+.hero .kicker::before{background:#f07d1a}
+.hero h1{color:#ffffff;font-size:clamp(3.1rem,7vw,5.4rem);line-height:.98;letter-spacing:-.035em;margin-top:26px;text-shadow:0 4px 34px rgba(0,0,0,.35)}
+.hero p{color:#dcebe2;font-size:19.5px;line-height:1.65;max-width:56ch}
+.hero .typing::after{background:#f07d1a}
+.hero .btn-ghost{color:#ffffff;border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.06);backdrop-filter:blur(8px)}
+.hero .btn-gold{background:linear-gradient(135deg,#12805f,#0a5c46);color:#ffffff;box-shadow:0 16px 34px -12px rgba(0,0,0,.55)}
+.stats{position:relative;z-index:2;width:min(1116px,calc(100% - 44px));margin:44px auto 0;padding:0 0 58px;gap:16px}
+.stat{background:rgba(9,40,32,.58);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.17);border-top:3px solid #f07d1a;border-radius:20px;padding:24px 26px;box-shadow:0 24px 48px -20px rgba(0,0,0,.6)}
+.stat b{color:#ffffff}
+.stat span{color:#c4dcd0}
+
+/* Esteira logo abaixo do hero, em faixa escura */
+.u2-marquee{background:#0b3d33;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);margin:0 0 6px;padding:15px 0}
+.u2-marquee .mq-item{color:#bfe6d2}
+.u2-marquee .mq-item::after{color:#f07d1a}
+
+/* ---------- SEÇÕES COM PROFUNDIDADE ---------- */
+#estoque{padding-top:88px}
+.sec-head{max-width:760px}
+.sec-head h2{font-size:clamp(2.3rem,4.8vw,3.4rem);line-height:1.04;letter-spacing:-.025em}
+.sec-head p{font-size:17.5px}
+.card{border-radius:24px;border-color:rgba(13,43,34,.06);box-shadow:0 18px 44px -20px rgba(11,61,51,.28)}
+.card:hover{box-shadow:0 34px 64px -24px rgba(11,61,51,.38)}
+.card .ph img{aspect-ratio:16/11}
+
+/* Financiamento: faixa escura profunda, painel claro flutuando */
+#financiamento{background:#0a352a;box-shadow:0 0 0 100vmax #0a352a;padding:84px 0 92px;margin-top:88px}
+.fin{border-radius:28px;padding:46px;border-color:transparent;box-shadow:0 40px 80px -32px rgba(0,0,0,.55)}
+.fin h2{font-size:clamp(1.9rem,3.6vw,2.6rem)}
+
+/* Serviços: cards maiores, respiro editorial */
+.svc{padding:30px 28px;border-radius:22px;border-color:rgba(13,43,34,.06);box-shadow:0 16px 38px -20px rgba(11,61,51,.25)}
+.svc b{font-size:17.5px}
+
+/* Avaliação: painel escuro cinematográfico */
+.rev{background:linear-gradient(150deg,#0d4433,#071f19);border-color:transparent;border-radius:28px;padding:52px 48px;box-shadow:0 36px 70px -30px rgba(7,31,25,.6)}
+.rev .big{color:#ffa04d}
+.rev p{color:#d3e6da!important}
+.rev .btn-ghost{color:#ffffff;border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.05)}
+
+/* Contato */
+.contact .box{padding:30px 28px;border-radius:22px;border-color:rgba(13,43,34,.06);box-shadow:0 16px 38px -20px rgba(11,61,51,.25)}
+
+/* Rodapé escuro completo, de ponta a ponta */
+#view-site footer{background:#071f19;border-top:none;color:#aecbbb;margin-top:84px;width:100vw;margin-left:calc(50% - 50vw);padding:58px max(22px,calc(50vw - 558px)) 64px;font-size:14px}
+#view-site footer p,#view-site footer span,#view-site footer small{color:#aecbbb}
+#view-site footer b{color:#ffffff}
+
+/* ---------- CONECTA+: casca em palco escuro (iframe intocado) ---------- */
+#view-aios{background:linear-gradient(180deg,var(--bg),var(--panel2))}
+.conecta-frame-wrap{background:linear-gradient(160deg,#0d4433,#071f19);border-radius:26px;box-shadow:0 38px 76px -28px rgba(7,31,25,.6);padding:16px!important;margin-top:30px!important}
+.conecta-frame-wrap iframe{border-radius:16px!important}
+
+/* ---------- PROPOSTA: painéis com profundidade ---------- */
+#view-prop .panel{border-radius:22px;border-color:rgba(13,43,34,.06);box-shadow:0 18px 44px -22px rgba(11,61,51,.3)}
+#view-prop .price-box{border-radius:26px;box-shadow:0 30px 60px -26px rgba(11,61,51,.4);padding:36px}
+
+/* ---------- MOBILE ---------- */
+@media(max-width:820px){
+  .hero-grid{padding:72px 22px 8px}
+  .hero h1{font-size:clamp(2.7rem,11.5vw,3.6rem)}
+  .hero p{font-size:17.5px}
+  .hero::before{background:linear-gradient(180deg,rgba(4,24,19,.93) 0%,rgba(4,24,19,.86) 55%,rgba(4,24,19,.62) 100%)}
+  .hero-img img{object-position:58% 30%}
+  .stats{padding-bottom:46px;margin-top:36px;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stat{padding:16px 14px;min-width:0}
+  .stat span{overflow-wrap:break-word}
+  .fin{padding:32px 26px}
+  .rev{padding:38px 28px}
+  #financiamento{padding:64px 0 72px}
+  #estoque{padding-top:64px}
+}
+
+</style>
 </body>
 </html>
